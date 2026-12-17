@@ -1,0 +1,1 @@
+# VisitID | MemberID | VisitedAt

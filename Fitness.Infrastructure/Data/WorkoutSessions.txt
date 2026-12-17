@@ -1,0 +1,1 @@
+# SessionID | TrainerID | Type | StartDateTime | DurationMinutes | Capacity | IsCancelled | MemberIds

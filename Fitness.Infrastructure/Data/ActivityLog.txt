@@ -1,0 +1,13 @@
+2026-12-15 22:26:08 | INFO  | Application Startup | FitZone management system started successfully
+2026-12-15 22:26:54 | INFO  | UserRegistered | UserName=ewewew, Role=User
+2026-12-15 23:40:01 | INFO  | Application Startup | FitZone management system started successfully
+2026-12-15 23:40:28 | INFO  | UserRegistered | UserName=lujkka, Role=Admin
+2026-12-15 23:41:10 | INFO  | UserLoggedIn | UserId=4, UserName=lujkka, Role=Admin
+2026-12-15 23:42:19 | INFO  | TrainerAdded | TrainerId=T03, Name=luka, Specialization=boxing coach
+2026-12-15 23:42:53 | INFO  | Application Startup | FitZone management system started successfully
+2026-12-15 23:43:13 | INFO  | UserRegistered | UserName=rrr, Role=User
+2026-12-15 23:43:23 | INFO  | UserLoggedIn | UserId=5, UserName=rrr, Role=User
+2026-12-15 23:44:19 | INFO  | MembershipPurchased | MemberId=5, MembershipId=MS101, Type=Basic, EndDate=2027-01-14
+2026-12-15 23:46:03 | INFO  | Application Startup | FitZone management system started successfully
+2026-12-15 23:46:35 | INFO  | UserRegistered | UserName=Luka, Role=Admin
+2026-12-15 23:46:49 | INFO  | UserLoggedIn | UserId=6, UserName=Luka, Role=Admin

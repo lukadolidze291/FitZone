@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Fitness.Application/Fitness.Application.csproj" />
+  <Project Path="Fitness.Core/Fitness.Core.csproj" />
+  <Project Path="Fitness.Infrastructure/Fitness.Infrastructure.csproj" />
+  <Project Path="Fitness.Ui/Fitness.UI.csproj" />
+</Solution>

@@ -1,0 +1,2 @@
+# MembershipID | MemberID | Type | StartDate | EndDate | RemainingVisits | Status
+MS101 | 5 | Basic | 2026-12-15 | 2027-01-14 | 6 | Active
